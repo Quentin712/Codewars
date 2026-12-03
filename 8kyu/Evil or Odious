@@ -1,0 +1,4 @@
+function evil(n) {
+  const numbers = n.toString(2).split('1').length - 1;
+  return numbers % 2 === 0 ? "It's Evil!" : "It's Odious!";
+}
