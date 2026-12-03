@@ -1,5 +1,5 @@
 function cookie(x) {
-  let name;
+  let name='';
 
   if (typeof x === "string") {
     name = "Zach";
