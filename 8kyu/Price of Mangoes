@@ -1,0 +1,14 @@
+function mango(quantity, price) {
+  let mangoes = 0;
+
+  for (let i = 1; i <= quantity; i++) {
+    if (i % 3 === 0) {
+      mangoes = mangoes + 1;
+    }
+  }
+
+  let paid = quantity - mangoes;
+  let total = paid * price;
+
+  return total;
+}
