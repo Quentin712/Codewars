@@ -1,0 +1,19 @@
+function displayValue(m) {
+  const hour = 60;
+  const day = hour * 24;
+  const week = day * 7;
+  const month = day * 28;
+
+  const parts = [
+    [Math.floor(m / month), 'month'],
+    [Math.floor((m % month) / week), 'week'],
+    [Math.floor((m % week) / day), 'day'],
+    [Math.floor((m % day) / hour), 'hour'],
+    [m % hour, 'minute'],
+  ];
+
+  return parts
+    .filter(([n]) => n > 0)
+    .map(([n, name]) => `${n} ${name}${n > 1 ? 's' : ''}`)
+    .join(' ');
+}
