@@ -1,0 +1,8 @@
+function enough(cap, on, wait) {
+  let free = cap - on;
+  if (wait > free) {
+  return wait - free;
+  } else {
+  return 0;
+  }
+}
